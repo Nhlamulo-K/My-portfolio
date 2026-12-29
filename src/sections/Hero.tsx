@@ -1,7 +1,7 @@
 import { ArrowDown } from "lucide-react"
 import { Github, Linkedin } from "lucide-brands"
 
-function About() {
+function Hero() {
     return (
     <section
       id="home"
@@ -73,4 +73,4 @@ function About() {
   )
 }
 
-export default About
+export default Hero
