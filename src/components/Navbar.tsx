@@ -35,7 +35,7 @@ function Navbar() {
 
         <div className="hidden md:flex items-center gap-4">
           <a
-            href="https://github.com/"
+            href="https://github.com/Nhlamulo-K"
             target="_blank"
             rel="noreferrer"
             className="text-gray-400 hover:text-purple-400"
@@ -44,7 +44,7 @@ function Navbar() {
           </a>
 
           <a
-            href="mailto:your-email@example.com"
+            href="mailto:nhlamokhoza57@gmail.com"
             className="text-gray-400 hover:text-purple-400"
           >
             <Mail size={20} />
@@ -77,7 +77,7 @@ function Navbar() {
 
           <div className="flex items-center gap-5 pt-3">
             <a
-              href="https://github.com/"
+              href="https://github.com/Nhlamulo-K"
               target="_blank"
               rel="noreferrer"
               className="text-gray-400 hover:text-purple-400"
@@ -86,7 +86,7 @@ function Navbar() {
             </a>
 
             <a
-              href="mailto:your-email@example.com"
+              href="mailto:nhlamokhoza57@gmail.com"
               className="text-gray-400 hover:text-purple-400"
             >
               <Mail size={20} />
