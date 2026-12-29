@@ -1,6 +1,6 @@
-import { useState } from 'react'
 import './App.css'
 import Navbar from './components/Navbar'
+import About from './sections/About'
 
 function App() {
   return (
@@ -8,7 +8,7 @@ function App() {
       <Navbar />
 
       <main>
-        <section id="home" className="min-h-screen"></section>
+        <About />
       </main>
     </div>
   )
